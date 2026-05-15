@@ -1,0 +1,218 @@
+[
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_fragment_chat.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\fragment_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_item_chat_message_sent.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\item_chat_message_sent.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\drawable_edit_text_bg.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\drawable\\edit_text_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\drawable_ic_profile_placeholder.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\drawable\\ic_profile_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_fragment_calendar.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\fragment_calendar.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_activity_language.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\activity_language.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_fragment_earnings.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\fragment_earnings.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_item_chat_message_received.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\item_chat_message_received.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\drawable_bg_chat_received.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\drawable\\bg_chat_received.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\drawable_bg_header_gradient.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\drawable\\bg_header_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_fragment_mentor_details.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\fragment_mentor_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\drawable_bg_rank_badge.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\drawable\\bg_rank_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_fragment_guru_profile.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\fragment_guru_profile.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-merged_res-60:/layout_fragment_guru_dashboard.xml.flat",
+        "source": "com.nimmaguru.app-main-62:/layout/fragment_guru_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_fragment_about_app.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\fragment_about_app.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\drawable_custom_progress_drawable.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\drawable\\custom_progress_drawable.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_fragment_class_details.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\fragment_class_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\drawable-night_gradient_gold_white.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\drawable-night\\gradient_gold_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\drawable_bg_chat_sent.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\drawable\\bg_chat_sent.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_item_skill.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\item_skill.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-merged_res-60:/layout_item_student_request.xml.flat",
+        "source": "com.nimmaguru.app-main-62:/layout/item_student_request.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_fragment_wall_of_fame.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\fragment_wall_of_fame.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_item_top_mentor.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\item_top_mentor.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_fragment_search.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\fragment_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_activity_role.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\activity_role.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\drawable_bg_icon_circle.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\drawable\\bg_icon_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_fragment_guru_dashboard.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\fragment_guru_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\menu_guru_nav_menu.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\menu\\guru_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_activity_signup.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\activity_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_item_upcoming_class.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\item_upcoming_class.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_fragment_appreciation.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\fragment_appreciation.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_dialog_host_class.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\dialog_host_class.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\drawable_gradient_gold_white.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\drawable\\gradient_gold_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\drawable_circle_bg.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\drawable\\circle_bg.xml"
+    },
+    {
+        "merged": "com.nimmaguru.app-merged_res-60:/layout_fragment_student_requests.xml.flat",
+        "source": "com.nimmaguru.app-main-62:/layout/fragment_student_requests.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_item_appreciation.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\item_appreciation.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_fragment_ai_assistant.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\fragment_ai_assistant.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_dialog_appreciation.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\dialog_appreciation.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_activity_profile_setup.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\activity_profile_setup.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_item_mentor.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\item_mentor.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_fragment_enrolled_classes.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\fragment_enrolled_classes.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\anim_fade_in.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\anim\\fade_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_item_category.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\item_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\menu_student_nav_menu.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\menu\\student_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\layout_shimmer_item_mentor.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\layout\\shimmer_item_mentor.xml"
+    },
+    {
+        "merged": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-merged_res-60:\\drawable_bg_rating_pill.xml.flat",
+        "source": "C:\\Users\\Adarsh N S\\.gradle\\daemon\\8.5\\com.nimmaguru.app-main-62:\\drawable\\bg_rating_pill.xml"
+    }
+]

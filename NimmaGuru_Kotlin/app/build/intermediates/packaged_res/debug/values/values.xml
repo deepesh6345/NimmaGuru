@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="accent">#565E71</color>
+    <color name="background">#FDFBFF</color>
+    <color name="black">#000000</color>
+    <color name="card_shadow">#1A000000</color>
+    <color name="error">#BA1A1A</color>
+    <color name="errorContainer">#FFDAD6</color>
+    <color name="gradient_end">#3788E5</color>
+    <color name="gradient_start">#0056D2</color>
+    <color name="gray">#9E9E9E</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_medium">#9E9E9E</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="onBackground">#1A1B1F</color>
+    <color name="onError">#FFFFFF</color>
+    <color name="onErrorContainer">#410002</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="onPrimaryContainer">#001B3F</color>
+    <color name="onSecondary">#FFFFFF</color>
+    <color name="onSecondaryContainer">#131C2C</color>
+    <color name="onSurface">#1A1B1F</color>
+    <color name="onSurfaceVariant">#44474F</color>
+    <color name="onTertiary">#FFFFFF</color>
+    <color name="onTertiaryContainer">#29132D</color>
+    <color name="outline">#75777F</color>
+    <color name="primary">#0056D2</color>
+    <color name="primaryContainer">#D7E2FF</color>
+    <color name="secondary">#565E71</color>
+    <color name="secondaryContainer">#DAE2F9</color>
+    <color name="soft_blue">#F0F4FF</color>
+    <color name="soft_blue_bg">#F0F4FF</color>
+    <color name="surface">#FDFBFF</color>
+    <color name="surfaceVariant">#E1E2EC</color>
+    <color name="tertiary">#715573</color>
+    <color name="tertiaryContainer">#FBD7FC</color>
+    <color name="white">#FFFFFF</color>
+    <string name="about_app">About App</string>
+    <string name="about_mentor">About Mentor</string>
+    <string name="app_name">Nimma Guru</string>
+    <string name="app_tagline">Connect • Learn • Grow</string>
+    <string name="appreciate">Appreciate</string>
+    <string name="appreciation_rating">Appreciation Rating</string>
+    <string name="appreciation_wall">Appreciation Wall</string>
+    <string name="available_timings">Available Timings</string>
+    <string name="celebrating_mentors">Celebrating our Mentors</string>
+    <string name="change_language">Change Language</string>
+    <string name="classes_hosted">Classes Hosted</string>
+    <string name="community_calendar">Community Calendar</string>
+    <string name="community_impact">Community Impact Score</string>
+    <string name="contact">Contact</string>
+    <string name="create_account">Create Account</string>
+    <string name="default_web_client_id" translatable="false">847671974752-kcoim930au4dm5vb9d8me8fco5gcjnc4.apps.googleusercontent.com</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="email_address">Email Address</string>
+    <string name="english">English</string>
+    <string name="estimated_earnings">Estimated Earnings</string>
+    <string name="experience">Experience</string>
+    <string name="expertise_skills">Expertise &amp; Skills</string>
+    <string name="explore_categories">Explore Categories</string>
+    <string name="explore_mentors">Explore Mentors</string>
+    <string name="full_name">Full Name</string>
+    <string name="gcm_defaultSenderId" translatable="false">847671974752</string>
+    <string name="google_api_key" translatable="false">AIzaSyDpdLj7a-_asIfdPn5U8CEYA8lgh4Lot9A</string>
+    <string name="google_app_id" translatable="false">1:847671974752:android:f405b1edc3c38b6b4b1c05</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDpdLj7a-_asIfdPn5U8CEYA8lgh4Lot9A</string>
+    <string name="google_sign_in">Sign in with Google</string>
+    <string name="google_storage_bucket" translatable="false">nimma-guru.firebasestorage.app</string>
+    <string name="guru_analytics">Guru Analytics &amp; Earnings</string>
+    <string name="hindi">हिंदी (Hindi)</string>
+    <string name="host_a_class">Host a Class</string>
+    <string name="join_class">Join Class</string>
+    <string name="join_community">Join our mentor community</string>
+    <string name="kannada">ಕನ್ನಡ (Kannada)</string>
+    <string name="languages_known">Languages Known</string>
+    <string name="login">Login</string>
+    <string name="login_to_account">Login to your account</string>
+    <string name="logout">Logout</string>
+    <string name="manage_guru_profile">Manage Guru Profile</string>
+    <string name="namaste">Namaste,</string>
+    <string name="nav_ai">Guru AI</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_earnings">Earnings</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_wall">Wall</string>
+    <string name="no_gurus_found">No Gurus found</string>
+    <string name="notif_class_reminder">Class Reminder</string>
+    <string name="notif_class_reminder_body">Your class starts in 30 minutes.</string>
+    <string name="notif_new_appreciation">New Appreciation!</string>
+    <string name="notif_new_appreciation_body">A student has posted a thank you note on your wall.</string>
+    <string name="notif_new_request">New Mentorship Request</string>
+    <string name="notif_new_request_body">A student is looking for your guidance!</string>
+    <string name="password">Password</string>
+    <string name="performance_overview">Performance Overview</string>
+    <string name="please_fill_all">Please fill in all details</string>
+    <string name="project_id" translatable="false">nimma-guru</string>
+    <string name="recent_payouts">Recent Payouts</string>
+    <string name="recommended_gurus">Recommended Gurus</string>
+    <string name="register">Register</string>
+    <string name="request_mentorship">Request Mentorship</string>
+    <string name="role_guru">Guru</string>
+    <string name="role_student">Student</string>
+    <string name="say_thank_you">Say Thank You</string>
+    <string name="search_hint">Search by subject, village, or skill...</string>
+    <string name="select_language">Select Language</string>
+    <string name="submit">Submit</string>
+    <string name="suggested_villages">Suggested Villages</string>
+    <string name="tamil">தமிழ் (Tamil)</string>
+    <string name="telugu">తెలుగు (Telugu)</string>
+    <string name="total_students">Total Students</string>
+    <string name="try_different_keywords">Try searching with different keywords</string>
+    <string name="upcoming_classes">Upcoming Classes</string>
+    <string name="view_all">View All</string>
+    <string name="weekly_sessions">Weekly Sessions</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="write_note">Write a thank you note...</string>
+    <style name="ChipTextAppearance" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:textColor">@color/primary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+    <style name="TextAppearance.NimmaGuru.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textColor">@color/onSurfaceVariant</item>
+    </style>
+    <style name="TextAppearance.NimmaGuru.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/onBackground</item>
+    </style>
+    <style name="TextAppearance.NimmaGuru.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/onSurface</item>
+    </style>
+    <style name="Theme.NimmaGuru" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/onPrimary</item>
+        <item name="colorPrimaryContainer">@color/primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/onPrimaryContainer</item>
+
+        
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/onSecondary</item>
+        <item name="colorSecondaryContainer">@color/secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/onSecondaryContainer</item>
+
+        
+        <item name="android:windowBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/onSurface</item>
+
+        
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">false</item>
+
+        
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.NimmaGuru.HeadlineLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.NimmaGuru.TitleMedium</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.NimmaGuru.BodyLarge</item>
+    </style>
+    <style name="Widget.NimmaGuru.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+</resources>

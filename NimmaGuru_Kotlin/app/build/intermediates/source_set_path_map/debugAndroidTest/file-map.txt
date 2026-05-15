@@ -1,0 +1,6 @@
+com.nimmaguru.app.test.app-jetified-annotation-experimental-1.3.0-0 C:\Users\Adarsh N S\.gradle\caches\transforms-3\9697dd32a0c626150eb53eed2c1be838\transformed\jetified-annotation-experimental-1.3.0\res
+com.nimmaguru.app.test.app-jetified-core-1.5.0-1 C:\Users\Adarsh N S\.gradle\caches\transforms-3\af82162ac97fed53e6b59c5114fa7a9c\transformed\jetified-core-1.5.0\res
+com.nimmaguru.app.test.app-androidTest-2 D:\NimmaGuru_Kotlin\NimmaGuru_Kotlin\app\build\generated\res\resValues\androidTest\debug
+com.nimmaguru.app.test.app-mergeDebugAndroidTestResources-3 D:\NimmaGuru_Kotlin\NimmaGuru_Kotlin\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.nimmaguru.app.test.app-mergeDebugAndroidTestResources-4 D:\NimmaGuru_Kotlin\NimmaGuru_Kotlin\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.nimmaguru.app.test.app-merged_res-5 D:\NimmaGuru_Kotlin\NimmaGuru_Kotlin\app\build\intermediates\merged_res\debugAndroidTest

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "847671974752",
+    "project_id": "nimma-guru",
+    "storage_bucket": "nimma-guru.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:847671974752:android:f405b1edc3c38b6b4b1c05",
+        "android_client_info": {
+          "package_name": "com.nimmaguru.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "847671974752-16563f41kpimovuicjmr3rblsu9ba8q9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nimmaguru.app",
+            "certificate_hash": "cf3496f66eed04e426e66a348f657847329ba4e6"
+          }
+        },
+        {
+          "client_id": "847671974752-kcoim930au4dm5vb9d8me8fco5gcjnc4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpdLj7a-_asIfdPn5U8CEYA8lgh4Lot9A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "847671974752-kcoim930au4dm5vb9d8me8fco5gcjnc4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
